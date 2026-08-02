@@ -1,0 +1,21 @@
+# Last-Minute Optics
+
+> Free educational video lecture series and review resources on clinical optics and refraction, presented by David G. Hunter, MD, PhD, for ophthalmology residents, medical students, optometrists, and eye care professionals studying for board exams.
+
+Last-Minute Optics is presented by David G. Hunter, MD, PhD, Ophthalmologist-in-Chief at Boston Children's Hospital and Professor of Ophthalmology at Harvard Medical School. The centerpiece is a six-hour recorded lecture series on optics and refraction, originally presented at the 2010 San Antonio Ophthalmology Course, made freely available online as streamable video with an accompanying study handout. The site also promotes Dr. Hunter's companion review book "Last-Minute Optics: A Concise Review of Optics, Refraction, and Contact Lenses" (Elsevier, 3rd edition), co-authored with Michael J. Wan and Constance E. West, and a related book on strabismus surgery.
+
+Contributors:
+- David G. Hunter, MD, PhD — Ophthalmologist-in-Chief, Boston Children's Hospital; Professor and Vice Chair of Ophthalmology, Harvard Medical School. Specializes in pediatric strabismus surgery and amblyopia detection technology.
+- Constance E. West, MD — Retired Director, Division of Pediatric Ophthalmology, Cincinnati Children's Hospital Medical Center. Internationally recognized teacher of ophthalmic optics.
+- Michael J. Wan, MD, FRCSC — Pediatric ophthalmologist, The Hospital for Sick Children; Assistant Professor, University of Toronto. Trained under Dr. Hunter at Boston Children's Hospital. Research focus: pediatric neuro-ophthalmology and strabismus.
+
+## Pages
+
+- [Welcome](https://www.lastminuteoptics.com/): Site introduction and an embedded excerpt from the lecture series.
+- [About Us](https://www.lastminuteoptics.com/about-us.html): Full biographies of Drs. Hunter, West, and Wan.
+- [Lectures and Books](https://www.lastminuteoptics.com/lectures-and-books.html): Links to the full video lecture series (2010, 2019, 2020 recordings) and the two review books.
+- [Contact](https://www.lastminuteoptics.com/contact.html): Contact details for Dr. Hunter and a curated list of external optics education resources (simulators, animations, videos).
+
+## Topics covered
+
+Clinical optics, refraction, vergence and lens power calculations, retinoscopy, contact lenses, strabismus surgery, pediatric ophthalmology, and general ophthalmic optics education for board exam preparation.
